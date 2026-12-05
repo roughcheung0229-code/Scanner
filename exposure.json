@@ -13,85 +13,85 @@
    "qty": 91,
    "entry": 25.57,
    "stop": 25.57,
-   "mark_price": 29.66,
-   "mark_date": "2026-12-02",
+   "mark_price": 29.73,
+   "mark_date": "2026-12-04",
    "note": "TP1 後推 BE",
    "risk_r": 0.0,
-   "notional": 2699.06
+   "notional": 2705.43
   },
   {
    "ticker": "MRNA",
    "qty": 14,
    "entry": 215.6,
    "stop": 208.9,
-   "mark_price": 252.67,
-   "mark_date": "2026-12-02",
+   "mark_price": 253.34,
+   "mark_date": "2026-12-04",
    "note": "初始 SL",
    "risk_r": 0.938,
-   "notional": 3537.38
+   "notional": 3546.76
   },
   {
    "ticker": "FUN",
    "qty": 333,
    "entry": 11.05,
    "stop": 10.76,
-   "mark_price": 11.71,
-   "mark_date": "2026-12-02",
+   "mark_price": 12.1,
+   "mark_date": "2026-12-04",
    "note": "初始 SL",
    "risk_r": 0.9657,
-   "notional": 3899.43
+   "notional": 4029.3
   },
   {
    "ticker": "SN",
    "qty": 12,
    "entry": 223.01,
    "stop": 223.01,
-   "mark_price": 256.05,
-   "mark_date": "2026-12-02",
+   "mark_price": 262.71,
+   "mark_date": "2026-12-04",
    "note": "TP1 後推 BE",
    "risk_r": 0.0,
-   "notional": 3072.6
+   "notional": 3152.52
   },
   {
    "ticker": "PCOR",
    "qty": 45,
    "entry": 71.66,
    "stop": 71.66,
-   "mark_price": 80.69,
-   "mark_date": "2026-12-02",
+   "mark_price": 80.95,
+   "mark_date": "2026-12-04",
    "note": "TP1 後推 BE",
    "risk_r": 0.0,
-   "notional": 3631.05
+   "notional": 3642.75
   },
   {
    "ticker": "LQDA",
    "qty": 47,
    "entry": 54.8,
    "stop": 54.8,
-   "mark_price": 60.85,
-   "mark_date": "2026-12-02",
+   "mark_price": 61.45,
+   "mark_date": "2026-12-04",
    "note": "TP1 後推 BE",
    "risk_r": 0.0,
-   "notional": 2859.95
+   "notional": 2888.15
   },
   {
    "ticker": "CDNA",
    "qty": 50,
    "entry": 75.25,
    "stop": 73.35,
-   "mark_price": 87.01,
-   "mark_date": "2026-12-02",
+   "mark_price": 83.24,
+   "mark_date": "2026-12-04",
    "note": "初始 SL",
    "risk_r": 0.95,
-   "notional": 4350.5
+   "notional": 4162.0
   }
  ],
  "planned_orders": [],
  "skipped_setups": [],
  "overnight_stop_confirmed": false,
- "updated": "2026-11-28 對賬；市值 2026-12-02 收市",
- "asof": "2026-12-02",
- "note": "已按 2026-11-28 TV Order History＋Positions 對賬；今次 UPDATE 只更新市值，持倉數量同 SL 未經新 TV CSV 核實。",
+ "updated": "2026-11-28 對賬；市值 2026-12-04 收市",
+ "asof": "2026-12-04",
+ "note": "已按 2026-11-28 TV Order History＋Positions 對賬；今次 UPDATE 只更新七個已對賬倉位市值，股數同 SL 未經新 TV CSV 核實。Z／PRMB／QXO／BSX 未納入本頁 R 及名義總額，唔代表佢哋唔存在。",
  "r_usd": 100.0,
  "buying_power": 30000.0,
  "max_total_r": 6.0,
@@ -99,9 +99,9 @@
  "positions_r": 2.8537,
  "pending_orders_r": 0,
  "total_r": 2.8537,
- "positions_notional": 24049.97,
+ "positions_notional": 24126.91,
  "pending_notional": 0.0,
- "notional_total": 24049.97,
+ "notional_total": 24126.91,
  "r_exceeded": false,
  "bp_exceeded": false,
  "new_order_gate_open": true
